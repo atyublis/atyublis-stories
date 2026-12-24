@@ -1,21 +1,7 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 1,
-  "updatedAt": "2026-12-24T04:15:00Z",
-  "announcement": "أهلاً بك في عالم إتيوبلس — أي قصة أو جزء جديد ينزل هيظهر هنا فورًا.",
-  "stories": [
-    {
-      "id": "demo-signal",
-      "title": "الإشارة الأولى",
-      "subtitle": "قصة تجريبية قصيرة توضح شكل الأجزاء والصور التي تربط الأحداث",
-      "author": "إتيوبلس",
-      "status": "تجريبية",
-      "genre": "غموض وإثارة",
-      "coverImage": "images/demo-cover.jpg",
-      "partsCount": 2,
-      "updatedAt": "2026-12-24T04:15:00Z",
-      "dataUrl": "stories/demo-signal/story.json",
-      "featured": true
-    }
-  ]
+  "version": 2,
+  "updatedAt": "2026-12-24T04:36:00Z",
+  "announcement": "المكتبة جاهزة الآن — قريبًا أول قصة جديدة في عالم إتيوبلس.",
+  "stories": []
 }
