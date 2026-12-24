@@ -1,7 +1,21 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 2,
-  "updatedAt": "2026-12-24T04:36:00Z",
-  "announcement": "المكتبة جاهزة الآن — قريبًا أول قصة جديدة في عالم إتيوبلس.",
-  "stories": []
+  "version": 3,
+  "updatedAt": "2026-12-24T04:43:00Z",
+  "announcement": "نزل الآن الجزء الأول من «قصة حب سوشيال» — اقرأه وشاهد صورة ربط الأحداث!",
+  "stories": [
+    {
+      "id": "social-love",
+      "title": "قصة حب سوشيال",
+      "subtitle": "من أول كلام خفيف في جروب 40 شخص… لأول صورة هدية في الخاص",
+      "author": "إتيوبلس",
+      "status": "مستمرة",
+      "genre": "رومانسي • اجتماعي",
+      "coverImage": "images/social-love-cover.jpg",
+      "partsCount": 1,
+      "updatedAt": "2026-12-24T04:43:00Z",
+      "dataUrl": "stories/social-love/story.json",
+      "featured": true
+    }
+  ]
 }
