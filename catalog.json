@@ -1,13 +1,14 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 5,
-  "updatedAt": "2026-12-25T01:17:00Z",
-  "announcement": "تم تفعيل الإعجابات والتعليقات الحيّة بين كل القُرّاء الآن! 🎉",
+  "version": 6,
+  "updatedAt": "2026-12-25T01:28:00Z",
+  "announcement": "نزل التحديث المهم (v1.2.0): إشعارات الأجزاء الجديدة + نافذة التحديث التلقائي!",
   "appUpdate": {
-    "latestVersionCode": 2,
-    "latestVersionName": "1.1.0",
+    "latestVersionCode": 3,
+    "latestVersionName": "1.2.0",
+    "forceUpdate": true,
     "downloadUrl": "https://github.com/atyublis/atyublis-stories/raw/main/releases/atyublis-world.apk",
-    "notes": "إضافة زر إعجاب وجنبه زر تعليق آخر كل جزء، تفاعلات بالإيموجي (❤️ 🔥 😮 😢 😂)، عداد مشاهدات، ترتيب الأكثر تفاعلًا، ودعم التحديث داخل التطبيق."
+    "notes": "إشعارات أندرويد فورية عند نزول أي جزء أو قصة جديدة، ونافذة تحديث تلقائية (إجبارية أو اختيارية) أول ما تفتح التطبيق، مع التفاعل والتعليقات الحية."
   },
   "community": {
     "enabled": true,
