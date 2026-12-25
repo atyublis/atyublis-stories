@@ -1,8 +1,21 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 3,
-  "updatedAt": "2026-12-24T04:43:00Z",
-  "announcement": "نزل الآن الجزء الأول من «قصة حب سوشيال» — اقرأه وشاهد صورة ربط الأحداث!",
+  "version": 4,
+  "updatedAt": "2026-12-25T01:05:00Z",
+  "announcement": "نزل التحديث الجديد (v1.1.0) بزر الإعجاب والتعليق والتفاعلات وعداد المشاهدات!",
+  "appUpdate": {
+    "latestVersionCode": 2,
+    "latestVersionName": "1.1.0",
+    "downloadUrl": "https://github.com/atyublis/atyublis-stories/raw/main/releases/atyublis-world.apk",
+    "notes": "إضافة زر إعجاب وجنبه زر تعليق آخر كل جزء، تفاعلات بالإيموجي (❤️ 🔥 😮 😢 😂)، عداد مشاهدات، ترتيب الأكثر تفاعلًا، ودعم التحديث داخل التطبيق."
+  },
+  "community": {
+    "enabled": false,
+    "provider": "firestore",
+    "firebaseProjectId": "",
+    "supabaseUrl": "",
+    "supabaseAnonKey": ""
+  },
   "stories": [
     {
       "id": "social-love",
