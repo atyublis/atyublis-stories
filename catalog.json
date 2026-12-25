@@ -1,8 +1,8 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 4,
-  "updatedAt": "2026-12-25T01:05:00Z",
-  "announcement": "نزل التحديث الجديد (v1.1.0) بزر الإعجاب والتعليق والتفاعلات وعداد المشاهدات!",
+  "version": 5,
+  "updatedAt": "2026-12-25T01:17:00Z",
+  "announcement": "تم تفعيل الإعجابات والتعليقات الحيّة بين كل القُرّاء الآن! 🎉",
   "appUpdate": {
     "latestVersionCode": 2,
     "latestVersionName": "1.1.0",
@@ -10,9 +10,9 @@
     "notes": "إضافة زر إعجاب وجنبه زر تعليق آخر كل جزء، تفاعلات بالإيموجي (❤️ 🔥 😮 😢 😂)، عداد مشاهدات، ترتيب الأكثر تفاعلًا، ودعم التحديث داخل التطبيق."
   },
   "community": {
-    "enabled": false,
+    "enabled": true,
     "provider": "firestore",
-    "firebaseProjectId": "",
+    "firebaseProjectId": "atyublis-world",
     "supabaseUrl": "",
     "supabaseAnonKey": ""
   },
