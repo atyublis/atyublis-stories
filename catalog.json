@@ -1,14 +1,14 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 7,
-  "updatedAt": "2026-12-25T01:44:00Z",
-  "announcement": "نزل الآن الجزء الثاني من «قصة حب سوشيال» — الكلام بقى مريح! 🔥",
+  "version": 8,
+  "updatedAt": "2026-12-31T04:57:00Z",
+  "announcement": "نزل التحديث الكبير (v1.3.0): دخول بجوجل، مستويات ونقط، شارة الكاتب، زر شارك، تواصل واتساب، وإشعارات فورية!",
   "appUpdate": {
-    "latestVersionCode": 3,
-    "latestVersionName": "1.2.0",
+    "latestVersionCode": 4,
+    "latestVersionName": "1.3.0",
     "forceUpdate": true,
     "downloadUrl": "https://github.com/atyublis/atyublis-stories/raw/main/releases/atyublis-world.apk",
-    "notes": "إشعارات أندرويد فورية عند نزول أي جزء أو قصة جديدة، ونافذة تحديث تلقائية (إجبارية أو اختيارية) أول ما تفتح التطبيق، مع التفاعل والتعليقات الحية."
+    "notes": "تسجيل دخول بجوجل، نظام 8 مستويات ونقط وكود دعوة، شارة «الكاتب — إتيوبلس»، زر شارك كصورة ولينك، قناة واتساب المطور، وإشعارات فورية (FCM) حتى والتطبيق مقفول!"
   },
   "community": {
     "enabled": true,
