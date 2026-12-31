@@ -1,8 +1,8 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 8,
-  "updatedAt": "2026-12-31T04:57:00Z",
-  "announcement": "نزل التحديث الكبير (v1.3.0): دخول بجوجل، مستويات ونقط، شارة الكاتب، زر شارك، تواصل واتساب، وإشعارات فورية!",
+  "version": 9,
+  "updatedAt": "2026-12-31T05:44:00Z",
+  "announcement": "نزل الآن الجزء الثالث من «قصة حب سوشيال» — شخص من الماضي! 🔥",
   "appUpdate": {
     "latestVersionCode": 4,
     "latestVersionName": "1.3.0",
@@ -21,13 +21,13 @@
     {
       "id": "social-love",
       "title": "قصة حب سوشيال",
-      "subtitle": "من أول كلام خفيف في جروب 40 شخص… لرسالة «تصبح على خير ❤️» قبل نص الليل",
+      "subtitle": "من أول كلام خفيف في جروب 40 شخص… لظهور شخص من الماضي يقلب كل حاجة",
       "author": "إتيوبلس",
       "status": "مستمرة",
       "genre": "رومانسي • اجتماعي",
       "coverImage": "images/social-love-cover.jpg",
-      "partsCount": 2,
-      "updatedAt": "2026-12-25T01:44:00Z",
+      "partsCount": 3,
+      "updatedAt": "2026-12-31T05:44:00Z",
       "dataUrl": "stories/social-love/story.json",
       "featured": true
     }
