@@ -1,8 +1,8 @@
 {
   "appTitle": "عالم إتيوبلس",
-  "version": 11,
-  "updatedAt": "2027-01-01T23:29:00Z",
-  "announcement": "نزل التحديث الكبير (v1.4.0): الاستماع الصوتي (راجل/بنت) في الخلفية + غرفة دردشة لحظية + إصلاح نظام النقط (+3/+1/+10) + لوحة تحكم الكاتب! 🔥",
+  "version": 12,
+  "updatedAt": "2027-01-02T00:47:31.216516Z",
+  "announcement": "نزل الجزء الأخير (4) من «قصة حب سوشيال» — القصة الآن مكتملة! 🎉",
   "appUpdate": {
     "latestVersionCode": 6,
     "latestVersionName": "1.4.0",
@@ -23,11 +23,11 @@
       "title": "قصة حب سوشيال",
       "subtitle": "من أول كلام خفيف في جروب 40 شخص… لظهور شخص من الماضي يقلب كل حاجة",
       "author": "إتيوبلس",
-      "status": "مستمرة",
+      "status": "مكتملة",
       "genre": "رومانسي • اجتماعي",
       "coverImage": "images/social-love-cover.jpg",
-      "partsCount": 3,
-      "updatedAt": "2026-12-31T05:44:00Z",
+      "partsCount": 4,
+      "updatedAt": "2027-01-02T00:47:31.216516Z",
       "dataUrl": "stories/social-love/story.json",
       "featured": true
     }
